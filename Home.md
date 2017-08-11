@@ -8,3 +8,11 @@ Project #4 - Using Deep learning for Driver mood classification
 
 Project #5 - Heart Attack Age prediction based on food habits/cholesterol levels recorded over years
 
+Project #6 - Using Video Analytics to determine class concentration and interaction between children and teachers. Capture the facial expressions of kids (1-7yrs) and determine their involvement and response to teaching methodology
+
+Project #7 - Using GAN to generate new styles / designs for Garments / Bags
+
+Project #8 - Image Captioning Video Analytics Project
+
+Project #9 - AI based music composer
+
