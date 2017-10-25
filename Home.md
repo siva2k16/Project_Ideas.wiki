@@ -16,3 +16,4 @@ Project #8 - Image Captioning Video Analytics Project
 
 Project #9 - AI based music composer
 
+Project #10  - Using Machine Learning to identify high priority customer escalation emails. From the huge set of customer queries use Bayesian classification to find unhappy customers and service them on priority
